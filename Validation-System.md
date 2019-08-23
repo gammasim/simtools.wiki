@@ -1,11 +1,12 @@
 # Introduction
 
-# List of Workflows
+# Validation Workflows
 
-## Ray-tracing
+## Ray-tracing WF
 
 ### MC Model Dependencies
 
 1. random_reflection_angle
 
 2. other
+
